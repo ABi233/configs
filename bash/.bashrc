@@ -1,6 +1,8 @@
-export HTTP_PROXY=http://192.168.x.x:7890
-export HTTPS_PROXY=http://192.168.x.x:7890
-export ALL_PROXY=http://192.168.x.x:7890
+proxy_url=http://192.168.x.x:7890
+
+export HTTP_PROXY="$proxy_url"
+export HTTPS_PROXY="$proxy_url"
+export ALL_PROXY="$proxy_url"
 
 export http_proxy="$HTTP_PROXY"
 export https_proxy="$HTTPS_PROXY"
