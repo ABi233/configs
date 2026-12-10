@@ -1,0 +1,17 @@
+onboarding = false
+
+[keys]
+navigate_workspace_up = ["up", "k"]
+navigate_workspace_down = ["down", "j"]
+detach = "prefix+d"
+next_tab = "ctrl+l"
+previous_tab = "ctrl+h"
+rename_tab = "prefix+comma"
+split_horizontal = "prefix+h"
+focus_pane_left = "prefix+left"
+# cycle_pane_next = "ctrl+j"
+cycle_pane_previous = "ctrl+k"
+
+[theme]
+name = "gruvbox"
+auto_switch = false
