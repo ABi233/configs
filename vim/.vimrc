@@ -34,5 +34,6 @@ set smartcase
 
 " 逐步显示搜索结果
 set incsearch 
+
 " 高亮搜索结果
 set hlsearch
